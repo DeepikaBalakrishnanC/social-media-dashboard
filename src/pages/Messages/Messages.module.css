@@ -1,0 +1,41 @@
+.container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.composeBox {
+  margin-bottom: 14px;
+}
+
+.composeBox textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  padding: 10px;
+  min-height: 70px;
+  resize: vertical;
+}
+
+.sendRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.messageCard {
+  margin-bottom: 12px;
+}
+
+.unread {
+  border-color: #3b82f6;
+}

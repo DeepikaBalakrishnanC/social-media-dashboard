@@ -1,0 +1,91 @@
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.titleRow {
+  margin-bottom: 16px;
+}
+
+.titleRow h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--muted-text);
+  font-size: 0.95rem;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3b82f6;
+}
+
+.name {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.username {
+  color: var(--muted-text);
+  font-size: 0.875rem;
+}
+
+.publicBadge,
+.privateBadge {
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.publicBadge {
+  background: #16a34a22;
+  color: #22c55e;
+}
+
+.privateBadge {
+  background: #b4530922;
+  color: #f59e0b;
+}
+
+.bioSnippet {
+  color: var(--muted-text);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.2em;
+}
+
+.actions {
+  margin-top: auto;
+  width: 100%;
+  padding-top: 8px;
+}

@@ -1,0 +1,110 @@
+.post {
+  margin-bottom: 20px;
+}
+
+.postHeader {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 15px;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+.content {
+  margin-bottom: 15px;
+
+  line-height: 1.6;
+}
+
+.postImage {
+  width: 100%;
+
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+
+  max-height: 400px;
+
+  object-fit: cover;
+}
+
+.actions {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 10px;
+}
+
+.actions button {
+  flex: 1;
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #374151;
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background: #4b5563;
+}
+
+.liked {
+  background: #2563eb !important;
+}
+
+.commentInput {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.commentInput input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: inherit;
+}
+
+.commentList {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.commentItem {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.emptyText {
+  color: var(--muted-text);
+}
+
+@media (max-width: 768px) {
+
+  .actions {
+    flex-direction: column;
+  }
+
+}

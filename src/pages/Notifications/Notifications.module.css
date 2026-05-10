@@ -1,0 +1,23 @@
+.container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.notificationRow {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 8px;
+}

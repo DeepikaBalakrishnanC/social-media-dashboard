@@ -1,0 +1,35 @@
+.main {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.composer {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.composer textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  padding: 10px;
+  min-height: 80px;
+  resize: vertical;
+}
+
+.row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rowSpread {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}

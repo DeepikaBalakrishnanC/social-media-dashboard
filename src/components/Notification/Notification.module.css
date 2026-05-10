@@ -1,0 +1,16 @@
+.notification {
+  margin-bottom: 12px;
+}
+
+.read {
+  opacity: 0.65;
+}
+
+.message {
+  margin-bottom: 8px;
+}
+
+.time {
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
